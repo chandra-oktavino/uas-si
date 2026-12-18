@@ -1,0 +1,29 @@
+<?php
+
+namespace App\Models;
+
+use Illuminate\Database\Eloquent\Model;
+
+class Penjualan extends Model
+{
+    protected $table = 'penjualan';
+    protected $primaryKey = 'id_penjualan';
+    public $timestamps = false;
+    protected $fillable = ['id_user', 'id_pelanggan', 'tanggal', 'total_harga', 'bayar', 'kembalian'];
+    protected $casts = ['tanggal' => 'datetime'];
+
+    public function user()
+    {
+        return $this->belongsTo(User::class, 'id_user', 'id_user');
+    }
+
+    public function pelanggan()
+    {
+        return $this->belongsTo(Pelanggan::class, 'id_pelanggan', 'id_pelanggan');
+    }
+
+    public function details()
+    {
+        return $this->hasMany(DetailPenjualan::class, 'id_penjualan', 'id_penjualan');
+    }
+}
