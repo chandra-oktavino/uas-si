@@ -43,4 +43,4 @@ PHP 8.2+, Composer, MySQL/MariaDB (XAMPP / Laragon cukup).
 | Admin | admin    | admin123  |
 | Kasir | kasir    | kasir123  |
 
-Segera ganti password lewat menu Pengguna sebelum dipakai sungguhan.
+
