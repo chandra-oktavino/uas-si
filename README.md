@@ -3,10 +3,10 @@
 Fitur: login (admin/kasir), dashboard, CRUD kategori/produk/pelanggan/pengguna,
 kasir (keranjang, stok berkurang otomatis, kembalian), riwayat + filter tanggal, struk cetak.
 
-Hak akses: **admin** = semua menu. **kasir** = dashboard, kasir, riwayat (miliknya), pelanggan.
+Hak akses: **admin** = semua menu. **kasir** = dashboard, kasir, riwayat transaksi, pelanggan.
 
 ## Persyaratan
-PHP 8.2+, Composer, MySQL/MariaDB (XAMPP / Laragon cukup).
+PHP 8.2+, Composer, MySQL/MariaDB (XAMPP / Laragon).
 
 ## Langkah instalasi
 1. Buat project Laravel baru:
